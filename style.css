@@ -1289,3 +1289,30 @@ form{
 }
 
 }
+.error{
+
+    color:red;
+
+    font-size:14px;
+
+    display:block;
+
+    margin-top:5px;
+
+    margin-bottom:15px;
+
+}
+
+input.error-field,
+textarea.error-field{
+
+    border:2px solid red;
+
+}
+
+input.success,
+textarea.success{
+
+    border:2px solid green;
+
+}
